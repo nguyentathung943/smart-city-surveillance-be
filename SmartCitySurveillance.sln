@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance", "SmartCitySurveillance\SmartCitySurveillance.csproj", "{0166B09D-022C-4C3F-A44B-9F1D4904E778}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance.Core", "SmartCitySurveillance.Core\SmartCitySurveillance.Core.csproj", "{2E111338-AE83-4E79-A174-92FEB2A1E87E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance.Domain", "SmartCitySurveillance.Domain\SmartCitySurveillance.Domain.csproj", "{693CE991-A23E-4156-B965-02FB628E9461}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance.Models", "SmartCitySurveillance.Models\SmartCitySurveillance.Models.csproj", "{122AFF2B-5C0B-4220-8FA2-4AEBCB403144}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance.UnitTests", "SmartCitySurveillance.UnitTests\SmartCitySurveillance.UnitTests.csproj", "{B7FDEB69-3CE2-4FCC-A8C2-19EA55BA435C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartCitySurveillance.Shared", "SmartCitySurveillance.Shared\SmartCitySurveillance.Shared.csproj", "{708553A3-3AC8-4755-B581-81C6F5C8C55B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0166B09D-022C-4C3F-A44B-9F1D4904E778}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0166B09D-022C-4C3F-A44B-9F1D4904E778}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0166B09D-022C-4C3F-A44B-9F1D4904E778}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0166B09D-022C-4C3F-A44B-9F1D4904E778}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E111338-AE83-4E79-A174-92FEB2A1E87E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E111338-AE83-4E79-A174-92FEB2A1E87E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E111338-AE83-4E79-A174-92FEB2A1E87E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E111338-AE83-4E79-A174-92FEB2A1E87E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{693CE991-A23E-4156-B965-02FB628E9461}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{693CE991-A23E-4156-B965-02FB628E9461}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{693CE991-A23E-4156-B965-02FB628E9461}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{693CE991-A23E-4156-B965-02FB628E9461}.Release|Any CPU.Build.0 = Release|Any CPU
+		{122AFF2B-5C0B-4220-8FA2-4AEBCB403144}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{122AFF2B-5C0B-4220-8FA2-4AEBCB403144}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{122AFF2B-5C0B-4220-8FA2-4AEBCB403144}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{122AFF2B-5C0B-4220-8FA2-4AEBCB403144}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7FDEB69-3CE2-4FCC-A8C2-19EA55BA435C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7FDEB69-3CE2-4FCC-A8C2-19EA55BA435C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7FDEB69-3CE2-4FCC-A8C2-19EA55BA435C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7FDEB69-3CE2-4FCC-A8C2-19EA55BA435C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{708553A3-3AC8-4755-B581-81C6F5C8C55B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{708553A3-3AC8-4755-B581-81C6F5C8C55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{708553A3-3AC8-4755-B581-81C6F5C8C55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{708553A3-3AC8-4755-B581-81C6F5C8C55B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEF4CAD0-FFD0-4048-B3B9-886BB26E7142}
+	EndGlobalSection
+EndGlobal
